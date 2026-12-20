@@ -822,7 +822,7 @@ fun EstrelaStudioApp() {
                         )
                         RangeSlider(
                             value = selStart..selEnd,
-                            onValueChange = { selStart = it.start; selEnd = it.end }
+                            onValueChange = { selStart = it.start; selEnd = it.endInclusive }
                         )
                     }
                 }
